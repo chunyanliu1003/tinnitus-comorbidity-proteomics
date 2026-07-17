@@ -1,0 +1,36 @@
+# R session and project files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Restricted participant-level data
+data_raw/*
+!data_raw/README.md
+
+# Local metadata files
+metadata/*
+!metadata/README.md
+
+# Generated files
+data_derived/*
+!data_derived/.gitkeep
+results/*
+!results/.gitkeep
+figures/*
+!figures/.gitkeep
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*

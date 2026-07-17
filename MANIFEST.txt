@@ -1,0 +1,20 @@
+Repository file manifest
+========================
+
+.gitattributes
+.gitignore
+README.md
+code/00_setup_and_helpers.R
+code/01_cohort_A_cwas.R
+code/02_proteomics_and_mediation.R
+code/03_multimorbidity_clustering.R
+code/04_subtype_proteomics_followup.R
+code/05_cohort_B_clinical_extension.R
+code/06_lifestyle_analysis.R
+code/07_functional_enrichment.R
+data_derived/.gitkeep
+data_raw/README.md
+figures/.gitkeep
+metadata/README.md
+results/.gitkeep
+run_all.R
